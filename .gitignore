@@ -1,0 +1,35 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ---- Virtual environments ----
+venv/
+.venv/
+env/
+.env/
+.conda/
+
+# ---- Raw gravitational-wave data (downloaded on demand, never committed) ----
+data/*
+!data/README.md
+*.hdf5
+*.h5
+*.gwf
+*.txt.gz
+
+# ---- Operating-system files ----
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# ---- Editors ----
+.vscode/
+.idea/

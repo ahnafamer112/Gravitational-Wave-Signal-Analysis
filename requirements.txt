@@ -1,0 +1,15 @@
+# Python dependencies for Gravitational_Wave_Signal_Analysis.ipynb
+# Minimum versions are those the code is written for; the notebook was executed with the
+# versions noted on the right (Python 3.13).
+numpy>=1.24        # tested 2.5.3
+scipy>=1.10        # tested 1.18.1
+pandas>=2.0        # tested 3.0.5
+matplotlib>=3.7    # tested 3.11.2
+seaborn>=0.13      # tested 0.13.2
+astropy>=5.3       # tested 8.0.3
+gwpy>=3.0          # tested 4.1.0
+gwosc>=0.7         # tested 0.8.3  (GWOSC data discovery, used by gwpy.fetch_open_data)
+h5py>=3.8          # tested 3.16.0 (reads GWOSC HDF5 files)
+jinja2>=3.1        # needed by pandas Styler tables
+jupyterlab>=4.0
+ipykernel>=6.0
